@@ -1,6 +1,13 @@
 cookbook-rb-arubacentral CHANGELOG
 ===============
 
+## 0.0.7
+
+  - Miguel Negrón
+    - [08cab9a] Merge pull request #8 from redBorder/feature/sbom
+  - manegron
+    - [08cab9a] Generate the SBOM and the vulnerability report of each release
+
 ## 0.0.6
 
   - manegron
