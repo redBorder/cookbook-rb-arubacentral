@@ -1,6 +1,13 @@
 cookbook-rb-arubacentral CHANGELOG
 ===============
 
+## 0.0.8
+
+  - Miguel Negrón
+    - [c4cf6bb] Merge pull request #9 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [f42c83c] Pin the CI tools and restrict the workflow token
+
 ## 0.0.7
 
   - Miguel Negrón
