@@ -1,6 +1,13 @@
 cookbook-rb-arubacentral CHANGELOG
 ===============
 
+## 0.0.9
+
+  - Miguel Negrón
+    - [1803e16] Merge pull request #13 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [41e1015] Update the pinned actions to their Node 24 versions
+
 ## 0.0.8
 
   - Miguel Negrón
