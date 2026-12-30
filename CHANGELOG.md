@@ -1,6 +1,13 @@
 cookbook-rb-arubacentral CHANGELOG
 ===============
 
+## 0.0.10
+
+  - Miguel Negrón
+    - [b954050] Merge pull request #14 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [51007f4] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 0.0.9
 
   - Miguel Negrón
